@@ -1,0 +1,74 @@
+{
+  "format": 1,
+  "kind": "modern",
+  "version": "modern-20261215-87122cba",
+  "importedAt": "2026-12-15T08:25:03+00:00",
+  "source": {
+    "description": "KoishiPro locales/<locale>/cards.cdb (modern four-language set)",
+    "directory": "KoishiPro-master-win32-zh-CN/locales",
+    "bundleVersionFile": "﻿2026/9/2 21:28:39",
+    "fileModifiedAt": {
+      "zh": "2026-06-24T07:22:04+00:00",
+      "ja": "2026-06-24T07:22:04+00:00",
+      "en": "2026-06-24T07:22:04+00:00",
+      "ko": "2026-06-24T07:22:04+00:00"
+    }
+  },
+  "redistribution": "KoishiPro 整合包自带 locales/<语言>/cards.cdb（程序 GPL-2.0；数据无单独许可文件；卡片文本版权属 Konami）。与本资源仓库既有 catalog/ 属同类公开再分发，维护者尚待确认再分发条件。",
+  "files": {
+    "zh": {
+      "file": "cards.zh.cdb",
+      "bytes": 7908352,
+      "sha256": "59a77a5c197a97fca4903a310f91c17157b1c3bb0370428f3b806c7e91f1cd99",
+      "datas": 14820,
+      "texts": 14820,
+      "aliases": 545,
+      "danglingAliases": 0,
+      "tokens": 258,
+      "emptyNames": 0,
+      "missingFromUnion": 26,
+      "extraVsZh": 0
+    },
+    "ja": {
+      "file": "cards.ja.cdb",
+      "bytes": 11847680,
+      "sha256": "d27e12522b0e6b6e1c4efd3c41e852f53037936eb10aab8a0dd0a48f1f6528d8",
+      "datas": 14844,
+      "texts": 14844,
+      "aliases": 567,
+      "danglingAliases": 0,
+      "tokens": 262,
+      "emptyNames": 0,
+      "missingFromUnion": 2,
+      "extraVsZh": 25
+    },
+    "en": {
+      "file": "cards.en.cdb",
+      "bytes": 7909376,
+      "sha256": "a18bbcf349e17a72d8a5d1e993849dab4989058cb6ae9c3178bf57c6b410dd27",
+      "datas": 14820,
+      "texts": 14820,
+      "aliases": 545,
+      "danglingAliases": 0,
+      "tokens": 258,
+      "emptyNames": 0,
+      "missingFromUnion": 26,
+      "extraVsZh": 0
+    },
+    "ko": {
+      "file": "cards.ko.cdb",
+      "bytes": 10540032,
+      "sha256": "18cc840176a3a4730195e81eb0c2d40f7991aa24238fb20c7252ba576ed5b823",
+      "datas": 14820,
+      "texts": 14820,
+      "aliases": 546,
+      "danglingAliases": 0,
+      "tokens": 258,
+      "emptyNames": 0,
+      "missingFromUnion": 26,
+      "extraVsZh": 1
+    }
+  },
+  "unionIds": 14846,
+  "warnings": []
+}

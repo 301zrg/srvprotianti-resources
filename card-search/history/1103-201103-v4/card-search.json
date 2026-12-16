@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "kind": "history",
+  "revision": "1103-201103-v4",
+  "manifestSha256": "7166833910bf7e5ce30b6bf319e3ae21eb1319b84965223a134c4eb3756d59c3",
+  "importedAt": "2026-12-15T08:25:08+00:00",
+  "banlist": "2011.3.1",
+  "banlistProtocolHash": "0x73ec4051",
+  "poolCards": 5267,
+  "errataRawIds": 276,
+  "errataCanonicalCards": 268,
+  "warnings": []
+}

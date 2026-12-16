@@ -5,3 +5,7 @@
 /engine/1103-706/cards.cdb filter=lfs diff=lfs merge=lfs -text
 /engine/1103-706/utility.lua -text
 /engine/1103-706/lflist.conf -text
+/card-search/**/*.cdb filter=lfs diff=lfs merge=lfs -text
+/card-search/**/*.json -text
+/card-search/**/*.conf -text
+/card-search/indexes/**/*.sqlite filter=lfs diff=lfs merge=lfs -text

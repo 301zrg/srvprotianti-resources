@@ -54,3 +54,12 @@ git lfs fsck
 GitHub 页面、Raw 链接或源码 ZIP 可能提供的是 LFS 指针；必须执行 LFS 拉取和服务端校验，
 不能把几行指针文本当作 SQLite 卡库。更新资源时提交新的 LFS 对象、完整 commit 与 SHA256
 并同步服务端清单，保留旧版本用于回退。
+
+## 查卡资源 card-search/
+
+独立于 `catalog/`（统计）和 `engine/`（对战引擎），只供服务端 `card-search` 插件使用。每个版本一个目录，发布后不可改字节：
+
+- `modern/<版本>/`：现代四语查询库 `cards.{zh,ja,en,ko}.cdb` 与 `manifest.json`（来源、字节、SHA-256、行数、ID 并集、再分发说明）。由服务端 `ops/scripts/card_search_resources.py import-modern` 从 KoishiPro 的 `locales/<语言>/cards.cdb` 校验后生成。
+- `history/<revision>/`：1103 历史展示库（四语 `cards.cdb`、`strings.conf`、`lflist.conf`、`manifest.json`）原样复制自已审核的环境发布目录，另加 `card-search.json` 记录导入时的 manifest 哈希与勘误卡统计。池内卡文以这里为准，不随现代库变化。
+
+固定版本、字节与哈希写在服务端 `ops/versions.json` 的 `cardSearch` 与 `cardSearchSource`。取得方式见服务端 `ops/docs/card-search-resources.md`。`history/1103-201103-v4` 是未发布候选，须与对应的 706 脚本联合发布后才能启用。
