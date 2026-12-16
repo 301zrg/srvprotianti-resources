@@ -8,3 +8,4 @@
 /card-search/**/*.cdb filter=lfs diff=lfs merge=lfs -text
 /card-search/**/*.json -text
 /card-search/**/*.conf -text
+/card-search/indexes/**/*.sqlite filter=lfs diff=lfs merge=lfs -text
