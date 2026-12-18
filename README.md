@@ -4,6 +4,10 @@
 接口拒绝向它新增这四份文件，因此资源在这个独立仓库发布。安装、云端测试和校验工具仍归
 [srvprotianti 的 ops 目录](https://github.com/301zrg/srvprotianti/tree/restructure2/ops)。
 
+## 迁机候选
+
+`engine/1103-v7` 和 `engine/1103-v8` 分别供旧版恢复和新版预装使用。每个目录的 base-layer.json 仅包含相对 mycard/ygopro-scripts 的 5864b6f6e 的删除项和替换文件。来源为已复核的 1103 历史基础层，v8 另取 d9b3e876 的 47 份脚本。按文件名排序后对换行归一化的内容校验，随后单独叠加 specials 的 706 目录及合成 utility.lua。真实上线时间由服务端另行登记。
+
 ## 当前资源
 
 `catalog/` 中有 `cards.zh.cdb`、`cards.en.cdb`、`cards.ja.cdb`、`cards.ko.cdb`。
